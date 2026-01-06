@@ -48,7 +48,7 @@ const Register:FC = () => {
                   type="text"
                   error={errors.username}
                   register={register('username', {
-                    required: '',
+                    required: 'Поле обязательно для заполнения',
                     minLength: {
                       value: 6,
                       message: 'Минимум 6 символов'
@@ -61,7 +61,7 @@ const Register:FC = () => {
                   type="email"
                   error={errors.email}
                   register={register('email', {
-                    required: '',
+                    required: 'Поле обязательно для заполнения',
                   })}
                 />
                 <CustomInput
@@ -70,7 +70,7 @@ const Register:FC = () => {
                   type="password"
                   error={errors.password}
                   register={register('password', {
-                    required: '',
+                    required: 'Поле обязательно для заполнения',
                     minLength: {
                       value: 8,
                       message: 'Минимум 8 символов'
@@ -83,7 +83,7 @@ const Register:FC = () => {
                   type="password"
                   error={errors.password2}
                   register={register('password2', {
-                    required: '',
+                    required: 'Поле обязательно для заполнения',
                     validate: (value) =>  value == password || 'Пароли не совпадают',
                     minLength: {
                       value: 8,
